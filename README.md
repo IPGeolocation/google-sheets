@@ -315,7 +315,7 @@ You can also use the dedicated `IPSECURITY` formula, which calls a specialized s
 =IPSECURITY(A2, "security.is_proxy")
 ```
 
-The difference between this and the standard [Security Formulas](#security-formulas) above is that `IPSECURITY` goes directly to the `/v3/security` endpoint, which may return more detailed results depending on your account plan. See [Technical Reference](#technical-reference) for endpoint details.
+The difference between this and the standard [Security Formulas](#security-formulas) above is that `IPSECURITY` goes directly to the `/v3/security` endpoint, which returns only security data and costs 2 credits per valid IP. The standard formulas call `/v3/ipgeo` with `include=security`, which returns the same security fields along with the base IP data and costs 3 credits. See [Technical Reference](#technical-reference) for endpoint details.
 
 ### Shortcut Formulas
 
