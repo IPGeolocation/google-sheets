@@ -13,7 +13,7 @@ Once you finish setup, head to the [All Available Formulas](#all-available-formu
 
 ---
 
-## What You Can Do With This Integration
+## What You Can Do with This Integration
 
 Once set up, you can enrich any list of IP addresses with the following data types.
 
@@ -31,7 +31,7 @@ This makes the integration ideal for fraud review teams, security analysts, mark
 
 ---
 
-## What You Need Before Starting
+## What You Need before Starting
 
 **A Google account with Google Sheets access** is required for the entire setup process.
 
@@ -381,7 +381,7 @@ This is also helpful when a formula returns a blank result and you want to check
 
 ---
 
-## Sharing This Template With Others
+## Sharing This Template with Others
 
 If you want to share this setup with your team or publish it as a template, share these two files: `Code.gs` (the Apps Script file) and `README.md` (this documentation file).
 
@@ -391,7 +391,7 @@ For the best onboarding experience, consider using the tab structure described i
 
 ---
 
-## Important Notes About API Keys
+## Important Notes about API Keys
 
 This spreadsheet uses one IPGeolocation.io API key for all of its formulas.
 
@@ -401,7 +401,7 @@ For a separate API key, use a separate copy of the sheet and set the key in that
 
 ---
 
-## Important Notes About API Credits
+## Important Notes about API Credits
 
 Basic IP lookups for country, city, time zone, currency, and ASN data use fewer credits per request than security lookups.
 
